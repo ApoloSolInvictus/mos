@@ -367,6 +367,26 @@ body {
   color: #926538;
 }
 
+.mos-service-gallery {
+  column-count: 4;
+  column-gap: 18px;
+}
+
+.mos-service-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 0 18px;
+  break-inside: avoid;
+  background: #16161a;
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .mos-service-gallery {
+    column-count: 3;
+  }
+}
+
 @media (max-width: 767px) {
   .mos-service-detail {
     padding: 64px 0 78px;
@@ -389,5 +409,14 @@ body {
   .mos-service-price-list__amounts {
     gap: 8px;
     font-size: 14px;
+  }
+
+  .mos-service-gallery {
+    column-count: 2;
+    column-gap: 12px;
+  }
+
+  .mos-service-gallery img {
+    margin-bottom: 12px;
   }
 }
