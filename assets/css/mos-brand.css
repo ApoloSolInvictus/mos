@@ -1,3 +1,22 @@
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 105px;
+}
+
+#inicio,
+#nosotros,
+#servicios,
+#portafolio,
+#contacto {
+  scroll-margin-top: 105px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 .logo a {
   display: inline-flex;
   align-items: center;
