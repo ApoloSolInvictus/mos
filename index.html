@@ -135,8 +135,9 @@
                                 <source src="assets/video/mos-web.mp4" type="video/mp4">
                                 Tu navegador no soporta video HTML5.
                             </video>
-                            <button class="mos-about-video__audio" data-mos-audio-toggle type="button" aria-label="Activar audio del video" aria-pressed="false" title="Activar audio">
+                            <button class="mos-about-video__audio" data-mos-audio-toggle type="button" aria-label="Activar audio del video" aria-pressed="false" title="Activar sonido">
                                 <i class="fas fa-volume-mute" aria-hidden="true"></i>
+                                <span data-mos-audio-label>Activar sonido</span>
                             </button>
                         </div>
                     </div>
@@ -553,15 +554,20 @@
             }
 
             var icon = button.querySelector("i");
+            var label = button.querySelector("[data-mos-audio-label]");
 
             function syncAudioButton() {
                 var isMuted = video.muted;
                 button.setAttribute("aria-pressed", String(!isMuted));
-                button.setAttribute("aria-label", isMuted ? "Activar audio del video" : "Desactivar audio del video");
-                button.setAttribute("title", isMuted ? "Activar audio" : "Desactivar audio");
+                button.setAttribute("aria-label", isMuted ? "Activar audio del video" : "Silenciar audio del video");
+                button.setAttribute("title", isMuted ? "Activar sonido" : "Silenciar video");
 
                 if (icon) {
                     icon.className = isMuted ? "fas fa-volume-mute" : "fas fa-volume-up";
+                }
+
+                if (label) {
+                    label.textContent = isMuted ? "Activar sonido" : "Silenciar";
                 }
             }
 

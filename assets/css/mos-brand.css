@@ -75,25 +75,49 @@
   right: 16px;
   bottom: 16px;
   z-index: 2;
-  width: 42px;
-  height: 42px;
-  border: 1px solid rgba(209, 159, 104, 0.9);
-  border-radius: 50%;
-  background: rgba(0, 0, 0, 0.82);
-  color: #d19f68;
-  font-size: 16px;
+  min-height: 46px;
+  padding: 0 15px;
+  border: 1px solid #f0d1a9;
+  border-radius: 3px;
+  background: #d19f68;
+  color: #080706;
+  font-family: "Oswald", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
   line-height: 1;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 9px;
+  text-transform: uppercase;
   cursor: pointer;
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.34);
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.55);
+  transition: background-color 160ms ease, color 160ms ease, transform 160ms ease;
 }
 
-.mos-about-video__audio:hover,
-.mos-about-video__audio:focus {
-  background: #d19f68;
-  color: #000;
+.mos-about-video__audio i {
+  font-size: 17px;
+}
+
+.mos-about-video__audio:hover {
+  background: #fff;
+  color: #080706;
+  transform: translateY(-2px);
+}
+
+.mos-about-video__audio:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+@media (max-width: 575px) {
+  .mos-about-video__audio {
+    right: 12px;
+    bottom: 12px;
+    min-height: 42px;
+    padding: 0 12px;
+    font-size: 12px;
+  }
 }
 
 .mos-translate {
