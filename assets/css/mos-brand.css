@@ -409,6 +409,30 @@ body {
   text-transform: uppercase;
 }
 
+.mos-service-price-list--barberia li {
+  align-items: flex-start;
+}
+
+.mos-service-price-list--barberia .mos-service-price-list__details {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.mos-service-price-list--barberia .mos-service-price-list__details > span {
+  display: block;
+}
+
+.mos-service-price-list--barberia .mos-service-price-list__details small {
+  display: block;
+  margin-top: 4px;
+  color: #62636b;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.55;
+  text-transform: none;
+}
+
 .mos-service-price-list__amounts {
   display: flex;
   flex: 0 0 auto;
@@ -463,6 +487,10 @@ body {
   .mos-service-price-list__amounts {
     gap: 8px;
     font-size: 14px;
+  }
+
+  .mos-service-price-list--barberia .mos-service-price-list__details small {
+    font-size: 12px;
   }
 
   .mos-service-gallery {
