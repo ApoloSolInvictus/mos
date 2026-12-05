@@ -354,6 +354,51 @@ body {
   }
 }
 
+@media (max-width: 575px) {
+  .footer-area .footer-bottom {
+    padding-bottom: 82px;
+  }
+
+  .footer-area .footer-bottom .footer-social {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    z-index: 9997;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    float: none;
+    padding: 5px 7px;
+    border: 1px solid rgba(209, 159, 104, 0.72);
+    background: rgba(0, 0, 0, 0.94);
+  }
+
+  .footer-area .footer-bottom .footer-social a {
+    display: inline-flex;
+    width: 36px;
+    height: 36px;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 1px solid rgba(209, 159, 104, 0.58);
+    border-radius: 50%;
+    background: #161616;
+    color: #d19f68;
+    font-size: 16px;
+  }
+
+  .footer-area .footer-bottom .footer-social a:hover,
+  .footer-area .footer-bottom .footer-social a:focus-visible {
+    background: #d19f68;
+    color: #080706;
+  }
+
+  .footer-area .footer-bottom .footer-social a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+  }
+}
+
 .mos-service-detail {
   padding: 88px 0 104px;
   background: #fffcf9;
